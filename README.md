@@ -41,7 +41,6 @@ A simple full-stack Blog Management Application built using React, Node.js, Expr
 
 ```bash
 git clone https://github.com/Avoodaiappan2004/Blog-Management-System.git
-cd RX_Square
 ```
 
 ### 2. Setup the database
